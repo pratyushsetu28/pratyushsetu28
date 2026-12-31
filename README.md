@@ -20,6 +20,7 @@ tools. I work across Python, TypeScript, React Native, and backend systems.
 | [Song Help](https://github.com/pratyushsetu28/song-help) | A browser prototype for voice recording, pitch/chord analysis and accompaniment | Web Audio, TypeScript, React, Three.js |
 | [Algo Trading System](https://github.com/pratyushsetu28/algo-trading-system) | A local research dashboard with optional LLM and broker integrations | Django, Python, Ollama / Anthropic integrations, paper mode |
 | [CPR Backtesting](https://github.com/pratyushsetu28/cpr-backtesting) | Offline strategy experiments with explicit simulation assumptions | Python, time-series data, reproducible research |
+| [Interview Scheduling](https://github.com/pratyushsetu28/interview-scheduling-public) | A credential-free source snapshot of a constraint-based scheduler | Java, Quarkus, OptaPlanner, availability constraints |
 
 ## How I approach the work
 
