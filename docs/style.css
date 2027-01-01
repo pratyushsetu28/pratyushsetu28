@@ -49,7 +49,9 @@ section[id], .project[id] { scroll-margin-top: 24px; }
 .projects { margin-top: 12px; }
 .project { display: grid; grid-template-columns: 135px minmax(0, 1fr); gap: 23px; border-bottom: 1px solid #ededed; padding: 19px 0; align-items: start; }
 .project:first-child { padding-top: 0; }
-.project img { width: 135px; height: 92px; border: 1px solid #e2e2e2; border-radius: 4px; display: block; object-fit: cover; }
+.project img, .project-mark { width: 135px; height: 92px; border: 1px solid #e2e2e2; border-radius: 4px; display: block; object-fit: cover; }
+.project-mark { display: grid; place-items: center; background: #121212; color: #fea62b; font: 56px/1 "Apple Symbols", "Segoe UI Symbol", sans-serif; }
+.project-mark:hover { text-decoration: none; }
 .project h3 { font-size: 17px; font-weight: 600; margin: -3px 0 5px; }
 .project p { margin-bottom: 6px; }
 .meta { color: #929292; font-size: 12px; line-height: 1.5; }
@@ -88,7 +90,7 @@ footer a { color: #777; }
   .entry h3 { font-size: 15px; }
   .role { font-size: 12px; }
   .project { grid-template-columns: 100px minmax(0, 1fr); gap: 15px; padding: 18px 0; }
-  .project img { width: 100px; height: 76px; }
+  .project img, .project-mark { width: 100px; height: 76px; }
   .project p { font-size: 14px; }
   .project h3 { font-size: 16px; }
   .meta { font-size: 11px; }
@@ -99,7 +101,7 @@ footer a { color: #777; }
   .entry { grid-template-columns: 68px 32px minmax(0, 1fr); }
   .org { width: 20px; }
   .project { grid-template-columns: 82px minmax(0, 1fr); gap: 12px; }
-  .project img { width: 82px; height: 65px; }
+  .project img, .project-mark { width: 82px; height: 65px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print {
