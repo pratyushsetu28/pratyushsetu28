@@ -69,17 +69,3 @@ These experience summaries describe my professional work; the repositories below
 - Top 10 in two Salesforce hackathons (2022): a Slack/Scheduler integration and an accessibility-testing game.
 
 Outside engineering: sketching, singing, badminton, football and reading research papers.
-
-Project documentation records setup, architecture and verification limits. Device-dependent features and optional integrations require their own environment; research repositories do not claim live trading performance.
-
-## Portfolio website
-
-The [personal site](https://pratyushsetu28.github.io/pratyushsetu28/) uses a compact, chronological layout inspired by [Andrej Karpathy’s website](https://karpathy.ai/). It is plain HTML and CSS, with original SVG project illustrations and no build dependencies.
-
-```sh
-git clone https://github.com/pratyushsetu28/pratyushsetu28.git
-cd pratyushsetu28
-python3 -m http.server 8000 --directory docs
-```
-
-Open `http://localhost:8000`. Edit `docs/index.html` for content, `docs/style.css` for presentation, and `docs/assets/` for the header image and project illustrations. GitHub Pages publishes the `docs/` directory from `main`.
