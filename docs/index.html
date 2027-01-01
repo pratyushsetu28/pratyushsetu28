@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pratyush Kumar is a machine learning engineer at Salesforce working on LLM agents, AutoML and distributed ML systems. Experience, projects and earlier experiments.">
+  <meta name="description" content="Pratyush Kumar is a Salesforce machine learning engineer working on Pi-based agent harnesses, text-to-SQL, knowledge graphs, agent memory and AutoML. Experience and projects.">
   <meta name="theme-color" content="#ffffff">
   <meta property="og:title" content="Pratyush Kumar">
   <meta property="og:description" content="LLM agents, AutoML and the systems behind them. Experience and independent projects.">
@@ -45,7 +45,7 @@
   <main id="main">
     <div class="bio">
       <p>I’m a machine learning and backend engineer on the AutoML team at <a href="https://www.salesforce.com/">Salesforce</a>. I work on conversational data science, agent infrastructure and the platform pieces that turn models into useful products.</p>
-      <p>My current interests are LLM agents, tabular in-context learning, distributed clustering, and understanding how models behave in production. Outside work, I build tools for visual explanations, audio analysis and everyday practice.</p>
+      <p>My work spans agent harnesses, text-to-SQL, knowledge graph retrieval, agent memory and ML platforms. Outside work, I build tools for visual explanations, audio analysis and everyday practice.</p>
     </div>
 
     <section id="experience" aria-labelledby="experience-title">
@@ -56,11 +56,15 @@
           <div class="emblem" aria-hidden="true"><span class="org">SF</span></div>
           <div class="entry-body">
             <h3><strong>Salesforce</strong><span class="role">Senior Member of Technical Staff · Machine Learning</span></h3>
-            <p>I build <strong>VDS (Virtual Data Scientist)</strong>, a conversational agent that profiles data, builds predictive models and explains what it finds. I work with Research to bring forecasting and deep analysis into production.</p>
+            <p>On the AutoML team, I build AI agents and the systems they rely on—from finding the right data to running queries, remembering feedback and monitoring models in production.</p>
             <ul class="topic-list">
-              <li><strong>Agents & AutoML.</strong> Contribute to the harness—planning, tool routing, schema validation, sandboxed execution, state and retries. Build the model-building agent on top, covering problem framing, leakage checks and AutoML orchestration.</li>
-              <li><strong>Tabular prediction.</strong> Own TabICL-based prediction from design through rollout, enabling in-context predictions on new datasets without a separate training cycle.</li>
-              <li><strong>ML systems.</strong> Scale K-Means and HDBSCAN with distributed execution and parameter selection. Build observability with Spark Streaming, Kafka and RDS for accuracy, stability, drift and fairness.</li>
+              <li id="agent-harness"><strong>Pi-based agent harness.</strong> I co-developed our shared harness and built the agent loop and context management: tool routing, session state, schema validation, sandboxed execution, retries and cost controls.</li>
+              <li id="virtual-data-scientist"><strong>Virtual Data Scientist.</strong> I built the agent for deep data insights and tabular prediction, owned the TabICL rollout, and partnered with Research to ship forecasting.</li>
+              <li id="model-builder"><strong>Model Builder.</strong> I built a LangGraph-based agent that delegates SQL generation to the Pi harness and uses AutoML for feature engineering and model training.</li>
+              <li id="text-to-sql"><strong>Text-to-SQL and knowledge graphs.</strong> I developed a loop that generates, executes, validates and refines SQL within object- and field-level access controls. Hybrid catalog retrieval and knowledge graphs help it select tables and discover join paths.</li>
+              <li id="agent-memory"><strong>Agent memory and evaluation.</strong> I develop tenant-scoped memory that carries confirmed user feedback across SQL sessions, with regression tests for retrieval, memory reuse, eviction and recovery.</li>
+              <li id="clustering"><strong>Clustering at scale.</strong> I built AutoML clustering support in EDC, scaling K-Means and HDBSCAN through distributed execution and automatic parameter selection.</li>
+              <li id="model-monitoring"><strong>Model monitoring.</strong> I built a production service with Spark Streaming, Kafka and RDS to track model accuracy, stability, drift and fairness.</li>
             </ul>
           </div>
         </article>
@@ -160,7 +164,7 @@
         <li>Qualified for the ICPC Asia Amritapuri Double-site Regional Contest (2020).</li>
         <li>Top 10 in two Salesforce hackathons (2022): a Slack/Scheduler integration and an accessibility-testing game.</li>
       </ul>
-      <p class="skill-note"><strong>Tools I work with:</strong> Java, Python, C++, SQL, Spark, Kafka, Redis, HBase, AWS, Docker and Kubernetes. My ML work spans AutoML, forecasting, clustering, evaluation and production monitoring.</p>
+      <p class="skill-note"><strong>Tools I work with:</strong> Java, Python, C++, SQL, Spark, Kafka, Redis, HBase, AWS, Docker and Kubernetes. My AI/ML work spans Pi, LangGraph, hybrid retrieval, knowledge graphs, agent memory, AutoML, forecasting and production monitoring.</p>
       <p>I also like sketching, singing, badminton, football and reading research papers.</p>
       <p>You can find me on <a href="https://github.com/pratyushsetu28">GitHub</a> and <a href="https://www.linkedin.com/in/pratyush-kumar-97a11216a/">LinkedIn</a>, or reach me at <a href="mailto:pratyushsetu28@gmail.com">pratyushsetu28@gmail.com</a>.</p>
     </section>

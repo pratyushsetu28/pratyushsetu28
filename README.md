@@ -4,7 +4,7 @@
 
 **Senior Member of Technical Staff, Machine Learning at Salesforce · IIT (ISM) Dhanbad**
 
-I build LLM agents and the platforms behind them. On Salesforce’s AutoML team, my work spans conversational data science, agent harnesses, tabular in-context prediction, distributed clustering and production model observability. I also build independent tools for visual explanations, mobile coaching and audio analysis.
+I build LLM agents and the platforms behind them. On Salesforce’s AutoML team, my work spans conversational data science, Pi-based agent harnesses, text-to-SQL, knowledge graph retrieval, tenant-scoped memory, tabular prediction and production model observability. I also build independent tools for visual explanations, mobile coaching and audio analysis.
 
 **[Portfolio](https://pratyushsetu28.github.io/pratyushsetu28/)** · [LinkedIn](https://www.linkedin.com/in/pratyush-kumar-97a11216a/) · [Email](mailto:pratyushsetu28@gmail.com)
 
@@ -14,10 +14,13 @@ I build LLM agents and the platforms behind them. On Salesforce’s AutoML team,
 
 **Senior Member of Technical Staff, Machine Learning · July 2025–present**
 
-- Build VDS (Virtual Data Scientist): a conversational agent for profiling data, forecasting, deep analysis and predictive modeling. Work with Research to bring forecasting and analysis into production with evaluation, scaling and guardrails.
-- Own TabICL-based prediction from design through rollout, using in-context learning on tabular datasets.
-- Contribute to the agent harness: planning, tool routing, schema validation, sandboxed execution, state, retries and cost controls. Build an ML model-building agent on it, covering problem framing, leakage checks and AutoML orchestration.
-- Scale K-Means and HDBSCAN with distributed execution and parameter selection; build ML observability with Spark Streaming, Kafka and RDS to track accuracy, stability, drift and fairness.
+- **Pi-based agent harness:** co-developed the shared harness and built its agent loop and context management, including tool routing, session state, schema validation, sandboxed execution, retries and cost controls.
+- **Virtual Data Scientist:** built the agent for deep insights and tabular prediction, owned the TabICL rollout, and partnered with Research to ship forecasting.
+- **Model Builder:** built a LangGraph-based agent that delegates SQL generation to the Pi harness and uses AutoML for feature engineering and model training.
+- **Text-to-SQL and knowledge graphs:** developed a query loop that generates, executes, validates and refines SQL within object- and field-level access controls. Used hybrid catalog retrieval and knowledge graphs to select tables and discover join paths.
+- **Agent memory and evaluation:** develop tenant-scoped memory for confirmed user feedback across SQL sessions, with regression tests for retrieval, reuse, eviction and recovery.
+- **Clustering:** built AutoML clustering support in EDC, scaling K-Means and HDBSCAN through distributed execution and automatic parameter selection.
+- **Model monitoring:** built a production service using Spark Streaming, Kafka and RDS to monitor accuracy, stability, drift and fairness.
 
 **Member of Technical Staff · November 2022–July 2025**
 
@@ -52,7 +55,7 @@ These experience summaries describe my professional work; the repositories below
 
 | Area | Tools and topics |
 | --- | --- |
-| LLMs & agents | Agent harnesses, tool calling, RAG, in-context learning, evaluation, guardrails |
+| LLMs & agents | Pi, LangGraph, agent harnesses, tool calling, text-to-SQL, hybrid retrieval, knowledge graphs, agent memory, evaluation |
 | Machine learning | AutoML, forecasting, K-Means, HDBSCAN, feature engineering, model ranking, drift and fairness |
 | Data & systems | Spark, Kafka, Redis, HBase, RDS, RocksDB, LevelDB, distributed systems |
 | Engineering | Java, Python, C++, SQL, AWS, Docker, Kubernetes, CI/CD, observability |
