@@ -1,4 +1,3 @@
-![Pratyush Kumar — Machine learning and LLM agents](assets/profile.svg)
 
 # Hi, I’m Pratyush Kumar.
 
