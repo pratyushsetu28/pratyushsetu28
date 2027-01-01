@@ -46,7 +46,6 @@ section[id] { scroll-margin-top: 24px; }
 .entry p:last-child { margin-bottom: 0; }
 .topic-list { padding-left: 19px; margin: 10px 0 0; }
 .topic-list li { padding-left: 2px; margin: 0 0 8px; }
-.section-note { color: #888; font-size: 13px; margin: -9px 0 24px; }
 .projects { margin-top: 12px; }
 .project { display: grid; grid-template-columns: 135px minmax(0, 1fr); gap: 23px; border-bottom: 1px solid #ededed; padding: 19px 0; align-items: start; }
 .project:first-child { padding-top: 0; }
