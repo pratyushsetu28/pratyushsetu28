@@ -3,7 +3,7 @@
 
 **Senior Member of Technical Staff, Machine Learning at Salesforce · IIT (ISM) Dhanbad**
 
-I build LLM agents and the platforms behind them. On Salesforce’s AutoML team, my work spans conversational data science, Pi-based agent harnesses, text-to-SQL, knowledge graph retrieval, tenant-scoped memory, tabular prediction and production model observability. I also build independent tools for visual explanations, mobile coaching and audio analysis.
+I build LLM agents and the platforms behind them. On Salesforce’s AutoML team, my work spans conversational data science, Pi-based agent harnesses, text-to-SQL, knowledge graph retrieval, tenant-scoped memory, tabular prediction and production model observability. I also build independent tools for coding workflows, visual explanations, mobile coaching and audio analysis.
 
 **[Portfolio](https://pratyushsetu28.github.io/pratyushsetu28/)** · [LinkedIn](https://www.linkedin.com/in/pratyush-kumar-97a11216a/) · [Email](mailto:pratyushsetu28@gmail.com)
 
@@ -39,6 +39,7 @@ These experience summaries describe my professional work; the repositories below
 
 | Project | What it does | Engineering focus |
 | --- | --- | --- |
+| [Tessryn](https://github.com/pratyushsetu28/tessryn) | Open-source coding-agent harness with a terminal UI, reviewed edits, background tasks and sourced project memory | Python, Agno, Textual, SQLite and GEPA optimization |
 | [Soul Gen](https://github.com/pratyushsetu28/soul-gen) | Turns structured stories into narrated, drawn visual explanations | Python, Pydantic, Remotion, scene contracts and local voice tooling |
 | [Praana](https://github.com/pratyushsetu28/praana) | Connects a daily breathing and meditation plan with practice and reflection | React Native, Expo, native pose detection, TTS, Supabase OAuth |
 | [Song Help](https://github.com/pratyushsetu28/song-help) | Browser recording, pitch/rhythm analysis and accompaniment exploration | Web Audio, TypeScript, React, Three.js |

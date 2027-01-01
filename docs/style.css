@@ -27,7 +27,7 @@ h1 { font-size: 38px; font-weight: 400; letter-spacing: -1.2px; line-height: 1.2
 .rule { border: 0; height: 1px; background: linear-gradient(90deg, transparent, #d5d5d5 15%, #d5d5d5 85%, transparent); margin: 20px 0 28px; }
 .bio { max-width: 840px; margin: 0 auto 38px; font-size: 17px; }
 p { margin: 0 0 13px; }
-section[id] { scroll-margin-top: 24px; }
+section[id], .project[id] { scroll-margin-top: 24px; }
 .section-title { font-size: 30px; font-weight: 400; letter-spacing: -.6px; line-height: 1.25; margin: 45px 0 24px; }
 .timeline { margin-top: 25px; }
 .entry { display: grid; grid-template-columns: 105px 66px minmax(0, 1fr); }
